@@ -28,5 +28,28 @@ Here you can find schemes for your terminal, and you can add more schemes if you
             "white": "#F8F8F8",
             "yellow": "#FFCC00"
         },
+        {
+            "background": "#2b2233",
+            "black": "#1e1824",
+            "blue": "#ff67d4",
+            "brightBlack": "#925393",
+            "brightBlue": "#ff85dd",
+            "brightCyan": "#adfffc",
+            "brightGreen": "#cdffad",
+            "brightPurple": "#ddadff",
+            "brightRed": "#ffadc2",
+            "brightWhite": "#EFEFFD",
+            "brightYellow": "#FFFFA5",
+            "cursorColor": "#ff67d4",
+            "cyan": "#98fffb",
+            "foreground": "#EFEFFD",
+            "green": "#c0ff98",
+            "name": "Delta",
+            "purple": "#d598ff",
+            "red": "#ff98b3",
+            "selectionBackground": "#492949",
+            "white": "#EFEFFD",
+            "yellow": "#F1FA8C"
+        },
 ]
 ```
