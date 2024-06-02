@@ -4,27 +4,29 @@ Here you can find schemes for your terminal, and you can add more schemes if you
 ## Windows Terminal Theme
 
 ```json
+ "schemes": [
         {
-            "background": "#0C0C0C",
-            "black": "#0C0C0C",
-            "blue": "#0037DA",
-            "brightBlack": "#767676",
-            "brightBlue": "#3B78FF",
-            "brightCyan": "#61D6D6",
-            "brightGreen": "#16C60C",
-            "brightPurple": "#B4009E",
-            "brightRed": "#E74856",
-            "brightWhite": "#F2F2F2",
-            "brightYellow": "#F9F1A5",
-            "cursorColor": "#FFFFFF",
-            "cyan": "#3A96DD",
-            "foreground": "#CCCCCC",
-            "green": "#13A10E",
-            "name": "Campbell",
-            "purple": "#881798",
-            "red": "#C50F1F",
-            "selectionBackground": "#FFFFFF",
-            "white": "#CCCCCC",
-            "yellow": "#C19C00"
+            "background": "#262335",
+            "black": "#57cbe6",
+            "blue": "#13121b",
+            "brightBlack": "#262335",
+            "brightBlue": "#71e5ff",
+            "brightCyan": "#81e8ff",
+            "brightGreen": "#8ef4c6",
+            "brightPurple": "#bf8afa",
+            "brightRed": "#fe6973",
+            "brightWhite": "#ffffff",
+            "brightYellow": "#ffd633",
+            "cursorColor": "#72f1b8",
+            "cyan": "#61e2ff",
+            "foreground": "#f8f8f8",
+            "green": "#72f1b8",
+            "name": "Retrowave",
+            "purple": "#af6df9",
+            "red": "#fe4450",
+            "selectionBackground": "#463465",
+            "white": "#f8f8f8",
+            "yellow": "#FFCC00"
         },
+]
 ```
