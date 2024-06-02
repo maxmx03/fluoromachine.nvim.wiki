@@ -8,9 +8,9 @@ Here you can find schemes for your terminal, and you can add more schemes if you
         {
             "background": "#262335",
             "black": "#495495",
-            "blue": "#57cbe6",
+            "blue": "#57CBE6",
             "brightBlack": "#262335",
-            "brightBlue": "#71E5FF",
+            "brightBlue": "#46A2B8",
             "brightCyan": "#81E8FF",
             "brightGreen": "#8EF4C6",
             "brightPurple": "#BF8AFA",
@@ -31,15 +31,15 @@ Here you can find schemes for your terminal, and you can add more schemes if you
         {
             "background": "#2B2233",
             "black": "#1E1824",
-            "blue": "#ff67d4",
+            "blue": "#FF67D4",
             "brightBlack": "#925393",
-            "brightBlue": "#FF85DD",
+            "brightBlue": "#CC52AA",
             "brightCyan": "#ADFFFC",
             "brightGreen": "#CDFFAD",
             "brightPurple": "#DDADFF",
             "brightRed": "#FFADC2",
             "brightWhite": "#EFEFFD",
-            "brightYellow": "#f1ffad",
+            "brightYellow": "#F1FFAD",
             "cursorColor": "#FFADC2",
             "cyan": "#98FFFB",
             "foreground": "#EFEFFD",
@@ -49,7 +49,30 @@ Here you can find schemes for your terminal, and you can add more schemes if you
             "red": "#FF98B3",
             "selectionBackground": "#492949",
             "white": "#EFEFFD",
-            "yellow": "#edff98"
+            "yellow": "#EDFF98"
         },
+        {
+            "background": "#262335",
+            "black": "#241B2F",
+            "blue": "#FFCC00",
+            "brightBlack": "#262335",
+            "brightBlue": "#CCA300",
+            "brightCyan": "#81E8FF",
+            "brightGreen": "#5BC193",
+            "brightPurple": "#CA147B",
+            "brightRed": "#FE6973",
+            "brightWhite": "#8BA7A7",
+            "brightYellow": "#CA147B",
+            "cursorColor": "#8BA7A7",
+            "cyan": "#61E2FF",
+            "foreground": "#8BA7A7",
+            "green": "#72F1B8",
+            "name": "Fluoromachine",
+            "purple": "#FC199A",
+            "red": "#FE4450",
+            "selectionBackground": "#463465",
+            "white": "#8BA7A7",
+            "yellow": "#FC199A"
+        }
 ]
 ```
