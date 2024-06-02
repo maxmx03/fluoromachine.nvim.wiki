@@ -52,7 +52,7 @@ Here you can find schemes for your terminal, and you can add more schemes if you
             "yellow": "#EDFF98"
         },
         {
-            "background": "#262335",
+            "background": "#200933",
             "black": "#241B2F",
             "blue": "#FFCC00",
             "brightBlack": "#262335",
