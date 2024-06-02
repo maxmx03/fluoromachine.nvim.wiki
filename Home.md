@@ -31,7 +31,7 @@ Here you can find schemes for your terminal, and you can add more schemes if you
         {
             "background": "#2B2233",
             "black": "#1E1824",
-            "blue": "#FF67D4",
+            "blue": "#ff67d4",
             "brightBlack": "#925393",
             "brightBlue": "#FF85DD",
             "brightCyan": "#ADFFFC",
@@ -40,7 +40,7 @@ Here you can find schemes for your terminal, and you can add more schemes if you
             "brightRed": "#FFADC2",
             "brightWhite": "#EFEFFD",
             "brightYellow": "#f1ffad",
-            "cursorColor": "#FF67D4",
+            "cursorColor": "#FFADC2",
             "cyan": "#98FFFB",
             "foreground": "#EFEFFD",
             "green": "#C0FF98",
