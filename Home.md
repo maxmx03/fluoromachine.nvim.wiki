@@ -6,7 +6,7 @@ Here you can find schemes for your terminal, and you can add more schemes if you
 ```json
  "schemes": [
         {
-            "background": "#262335",
+            "background": "#241B2F",
             "black": "#495495",
             "blue": "#57CBE6",
             "brightBlack": "#262335",
