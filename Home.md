@@ -90,9 +90,9 @@ Here you can find schemes for your terminal, and you can add more schemes if you
 # Then reload kitty for the config to take affect.
 # Alternatively copy paste below directly into kitty.conf
 
-wayland_titlebar_color #2B2233
+wayland_titlebar_color #2B2234
 foreground            #EFEFFD
-background            #2B2233
+background            #2B2234
 selection_foreground  #EFEFFD
 selection_background  #492949
 
@@ -160,9 +160,9 @@ inactive_border_color #925393
 # Then reload kitty for the config to take affect.
 # Alternatively copy paste below directly into kitty.conf
 
-wayland_titlebar_color #262335
+wayland_titlebar_color #262336
 foreground            #F8F8F8
-background            #262335
+background            #262336
 selection_foreground  #F8F8F8
 selection_background  #463465
 
